@@ -1,0 +1,56 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "workshops/01-intro-r-fundamentals/index.html",
+    "href": "workshops/01-intro-r-fundamentals/index.html",
+    "title": "Page Title Here",
+    "section": "",
+    "text": "Coming soon.",
+    "crumbs": [
+      "Page Title Here"
+    ]
+  },
+  {
+    "objectID": "workshops/04-intro-r-reports/index.html",
+    "href": "workshops/04-intro-r-reports/index.html",
+    "title": "Page Title Here",
+    "section": "",
+    "text": "Coming soon.",
+    "crumbs": [
+      "Page Title Here"
+    ]
+  },
+  {
+    "objectID": "workshops/03-intro-r-data-structures/index.html",
+    "href": "workshops/03-intro-r-data-structures/index.html",
+    "title": "Page Title Here",
+    "section": "",
+    "text": "Coming soon.",
+    "crumbs": [
+      "Page Title Here"
+    ]
+  },
+  {
+    "objectID": "workshops/02-intro-r-project-management/index.html",
+    "href": "workshops/02-intro-r-project-management/index.html",
+    "title": "Page Title Here",
+    "section": "",
+    "text": "Coming soon.",
+    "crumbs": [
+      "Page Title Here"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "ARCS",
+    "section": "",
+    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+  }
+]
