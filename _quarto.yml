@@ -1,0 +1,50 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "ARCS Workshop Series"
+  description: "Advancing Reproducibility with Computational Skills"
+  
+  navbar:
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Workshops"
+        menu:
+          - text: "Fundamentals"
+            href: workshops/01-intro-r-fundamentals/index.qmd
+          - text: "Project Management"
+            href: workshops/02-intro-r-project-management/index.qmd
+          - text: "Data Structures"
+            href: workshops/03-intro-r-data-structures/index.qmd
+          - text: "Reports"
+            href: workshops/04-intro-r-reports/index.qmd
+            
+    right:
+      - icon: github
+        href: https://github.com/firbolg/ARCS
+
+  sidebar:
+    - title: "Intro to R"
+      style: "docked"
+      background: light
+      contents:
+        - workshops/01-intro-r-fundamentals/index.qmd
+        - workshops/02-intro-r-project-management/index.qmd
+        - workshops/03-intro-r-data-structures/index.qmd
+        - workshops/04-intro-r-reports/index.qmd
+
+  page-footer:
+    left: "ARCS Series"
+    right: "Built with [Quarto](https://quarto.org)"
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    toc: true
+
+
+
